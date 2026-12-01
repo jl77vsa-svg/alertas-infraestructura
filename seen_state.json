@@ -1,24 +1,4 @@
 {
-  "68f5271b1c90005fa58bcf6c": {
-    "ts": 1795478645.560535,
-    "keyword": "MIT"
-  },
-  "7caa9816129d47b3ed4657db": {
-    "ts": 1795478785.2167017,
-    "keyword": "Quinto Puente"
-  },
-  "43de85ddf9c16f18980eb446": {
-    "ts": 1795478891.7197144,
-    "keyword": "Cierre vial"
-  },
-  "909ef5423bf0ea343e6a03c7": {
-    "ts": 1795479130.672293,
-    "keyword": "Registro Civil"
-  },
-  "e645b547b404af1a27e52834": {
-    "ts": 1795479132.1941533,
-    "keyword": "Registro Civil"
-  },
   "970d02333da1c83302b60b46": {
     "ts": 1795553427.4477515,
     "keyword": "Registro Civil"
@@ -282,5 +262,13 @@
   "f2b388bcf096816b003171fe": {
     "ts": 1796041679.3914707,
     "keyword": "Vía"
+  },
+  "7e9d3c325b5398c11a2021d9": {
+    "ts": 1796094486.2155418,
+    "keyword": "Cierre vial"
+  },
+  "2f8650a124c0cf0f654c1a74": {
+    "ts": 1796094731.509063,
+    "keyword": "Registro Civil"
   }
 }
