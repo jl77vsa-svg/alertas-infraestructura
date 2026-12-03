@@ -1,36 +1,4 @@
 {
-  "9eb5a39ae5ea31fa463ff8ea": {
-    "ts": 1795648240.6352315,
-    "keyword": "PROGEN"
-  },
-  "114d56b7e80f26f18cf89414": {
-    "ts": 1795648398.175598,
-    "keyword": "Cierre vial"
-  },
-  "20dd125ab300940ecfffa640": {
-    "ts": 1795648411.8292427,
-    "keyword": "Fenómeno del Niño"
-  },
-  "7a7d5d13048bb4d628c7f811": {
-    "ts": 1795648469.2861602,
-    "keyword": "Buses"
-  },
-  "db619e18a66b1954c5b1bbac": {
-    "ts": 1795648725.170993,
-    "keyword": "CTE"
-  },
-  "08a5de3890e1cdca73ba540f": {
-    "ts": 1795669907.9598548,
-    "keyword": "PROGEN"
-  },
-  "29a0b6eadedb656d70ffcf0e": {
-    "ts": 1795707054.9866498,
-    "keyword": "Cierre vial"
-  },
-  "111c787eb556e86a6aeb6385": {
-    "ts": 1795707251.627272,
-    "keyword": "Internet"
-  },
   "2fb3e00a6a4b292b2d02379b": {
     "ts": 1795737696.3462195,
     "keyword": "Vía"
@@ -270,5 +238,13 @@
   "e8cd65d3bad383cad292bebc": {
     "ts": 1796231328.658421,
     "keyword": "Registro Civil"
+  },
+  "bedc386650aec393597b9f64": {
+    "ts": 1796323808.225299,
+    "keyword": "Cierre vial"
+  },
+  "2d93f439ddd51d50ac450b39": {
+    "ts": 1796323966.7917478,
+    "keyword": "Conectividad"
   }
 }
