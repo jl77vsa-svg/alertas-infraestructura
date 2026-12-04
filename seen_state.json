@@ -1,32 +1,4 @@
 {
-  "f03118e4dfbc4494b7d69851": {
-    "ts": 1795803858.5432072,
-    "keyword": "Registro Civil"
-  },
-  "b36bb6bcbd03215fd646f360": {
-    "ts": 1795803860.074147,
-    "keyword": "Registro Civil"
-  },
-  "5710795604074dfac13438ca": {
-    "ts": 1795803861.5981665,
-    "keyword": "Registro Civil"
-  },
-  "32ce5acd6bd7b3167d9f2d71": {
-    "ts": 1795803863.1322007,
-    "keyword": "Registro Civil"
-  },
-  "ac833359fe43fe1a1f168aa7": {
-    "ts": 1795803864.6552656,
-    "keyword": "Registro Civil"
-  },
-  "9af687960c4b40b87a3cdf16": {
-    "ts": 1795803866.1737876,
-    "keyword": "Registro Civil"
-  },
-  "b45ef40324fa0442b2d66f51": {
-    "ts": 1795803926.559045,
-    "keyword": "CTE"
-  },
   "66d71abc17bfb197d4887bac": {
     "ts": 1795829624.23909,
     "keyword": "Vía"
@@ -222,5 +194,17 @@
   "41ea306c5a8490fce7ea41b2": {
     "ts": 1796378236.1224747,
     "keyword": "CNT"
+  },
+  "7ebf404cb535d31669636646": {
+    "ts": 1796410867.9761178,
+    "keyword": "Cierre vial"
+  },
+  "aa1778edb0b853f03b33ded1": {
+    "ts": 1796411136.1050315,
+    "keyword": "Registro Civil"
+  },
+  "b3fcb36d020ea2b8a4f99f80": {
+    "ts": 1796411137.5855265,
+    "keyword": "Registro Civil"
   }
 }
