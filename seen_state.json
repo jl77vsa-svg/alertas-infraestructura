@@ -1,36 +1,4 @@
 {
-  "2fb3e00a6a4b292b2d02379b": {
-    "ts": 1795737696.3462195,
-    "keyword": "Vía"
-  },
-  "15b6ed31c4e5657d3bad3924": {
-    "ts": 1795737697.9490273,
-    "keyword": "Vía"
-  },
-  "0ce0b114e01256f58a52b5c3": {
-    "ts": 1795737769.511213,
-    "keyword": "Derrumbe"
-  },
-  "abdc21f84839a659b0a89cc0": {
-    "ts": 1795737965.6021762,
-    "keyword": "Conectividad"
-  },
-  "0002bc8dde3c6671989bd6f9": {
-    "ts": 1795738040.6440945,
-    "keyword": "Registro Civil"
-  },
-  "fd0e258eeb6085d048842fa9": {
-    "ts": 1795767552.3820922,
-    "keyword": "CTE"
-  },
-  "a8df0bfdfc88e10755cc05fc": {
-    "ts": 1795767553.8549697,
-    "keyword": "CTE"
-  },
-  "9bc8b984d7c98f15aa4db0e8": {
-    "ts": 1795767582.3926685,
-    "keyword": "Roberto Luque"
-  },
   "f03118e4dfbc4494b7d69851": {
     "ts": 1795803858.5432072,
     "keyword": "Registro Civil"
@@ -246,5 +214,13 @@
   "2d93f439ddd51d50ac450b39": {
     "ts": 1796323966.7917478,
     "keyword": "Conectividad"
+  },
+  "75d6043bf6be66f1b0383ba8": {
+    "ts": 1796378016.0018528,
+    "keyword": "Cierre vial"
+  },
+  "41ea306c5a8490fce7ea41b2": {
+    "ts": 1796378236.1224747,
+    "keyword": "CNT"
   }
 }
