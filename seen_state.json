@@ -1,16 +1,4 @@
 {
-  "67df0e27d9dcdf588733e11b": {
-    "ts": 1795858049.152016,
-    "keyword": "Vía"
-  },
-  "4d8f2cf318be83892e3e6f86": {
-    "ts": 1795858360.5253565,
-    "keyword": "Registro Civil"
-  },
-  "d1cc7a360c61a06f9a70570b": {
-    "ts": 1795858361.9983115,
-    "keyword": "Registro Civil"
-  },
   "ab116a126af07d929a53fe81": {
     "ts": 1795888105.809386,
     "keyword": "Vía"
@@ -154,5 +142,9 @@
   "97f5f839e34ecbcd8fbe7e0a": {
     "ts": 1796434999.320751,
     "keyword": "Ministerio de Infraestructura"
+  },
+  "41aad46a926cfc1c48a4d607": {
+    "ts": 1796464423.1494977,
+    "keyword": "Quinto Puente"
   }
 }
