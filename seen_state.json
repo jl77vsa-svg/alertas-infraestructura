@@ -1,12 +1,4 @@
 {
-  "7e9d3c325b5398c11a2021d9": {
-    "ts": 1796094486.2155418,
-    "keyword": "Cierre vial"
-  },
-  "2f8650a124c0cf0f654c1a74": {
-    "ts": 1796094731.509063,
-    "keyword": "Registro Civil"
-  },
   "b2006f2fa483bcffb4d85bc9": {
     "ts": 1796160960.6332195,
     "keyword": "Cierre vial"
@@ -78,5 +70,33 @@
   "c71b85ce8a1da89cc908d76d": {
     "ts": 1796661308.040077,
     "keyword": "ANT"
+  },
+  "017257fc749cb59e3e6efb3f": {
+    "ts": 1796707508.6086864,
+    "keyword": "Quinto Puente"
+  },
+  "dbeb2e2b5d1a062effcd0615": {
+    "ts": 1796707510.236944,
+    "keyword": "Quinto Puente"
+  },
+  "5fae883abd73f1c8ce8fedc1": {
+    "ts": 1796707844.8121083,
+    "keyword": "Registro Civil"
+  },
+  "3856698465af00e610073775": {
+    "ts": 1796707846.4781754,
+    "keyword": "Registro Civil"
+  },
+  "164af90b52d9c121d3d4b3bc": {
+    "ts": 1796707932.5055742,
+    "keyword": "CTE"
+  },
+  "46084d3cafe0988e7618b773": {
+    "ts": 1796707934.1110833,
+    "keyword": "CTE"
+  },
+  "e8884e39f87504c869a82c6d": {
+    "ts": 1796707966.4053538,
+    "keyword": "Roberto Luque"
   }
 }
