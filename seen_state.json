@@ -1,16 +1,4 @@
 {
-  "adf0f7f7e235bc756a71f95c": {
-    "ts": 1796231000.7651298,
-    "keyword": "Vía"
-  },
-  "6592e46daf676235100f1a82": {
-    "ts": 1796231273.187723,
-    "keyword": "Internet"
-  },
-  "e8cd65d3bad383cad292bebc": {
-    "ts": 1796231328.658421,
-    "keyword": "Registro Civil"
-  },
   "bedc386650aec393597b9f64": {
     "ts": 1796323808.225299,
     "keyword": "Cierre vial"
@@ -126,5 +114,21 @@
   "a43149ed3282a079715f4c2d": {
     "ts": 1796830766.3950143,
     "keyword": "Cierre vial"
+  },
+  "30cd2993b87e329598ee5a3d": {
+    "ts": 1796882616.9118795,
+    "keyword": "Cierre vial"
+  },
+  "62e43d757adf16de7570cd3d": {
+    "ts": 1796882832.696293,
+    "keyword": "Celulares"
+  },
+  "3bdeedf00a5b80f05ac7f292": {
+    "ts": 1796882873.8807704,
+    "keyword": "Registro Civil"
+  },
+  "7bd7eae3e09726dbe4ef27b7": {
+    "ts": 1796882959.6150515,
+    "keyword": "Roberto Luque"
   }
 }
