@@ -1,12 +1,4 @@
 {
-  "bedc386650aec393597b9f64": {
-    "ts": 1796323808.225299,
-    "keyword": "Cierre vial"
-  },
-  "2d93f439ddd51d50ac450b39": {
-    "ts": 1796323966.7917478,
-    "keyword": "Conectividad"
-  },
   "75d6043bf6be66f1b0383ba8": {
     "ts": 1796378016.0018528,
     "keyword": "Cierre vial"
@@ -129,6 +121,26 @@
   },
   "7bd7eae3e09726dbe4ef27b7": {
     "ts": 1796882959.6150515,
+    "keyword": "Roberto Luque"
+  },
+  "715a4b597713508eb96596a0": {
+    "ts": 1796941727.6517339,
+    "keyword": "Vía"
+  },
+  "16694cc266b810285d9cb9a3": {
+    "ts": 1796942132.8341625,
+    "keyword": "Roberto Luque"
+  },
+  "b2960646111ad6606e634074": {
+    "ts": 1796942134.4307835,
+    "keyword": "Roberto Luque"
+  },
+  "a0833f1369ec8dd3f28ab3db": {
+    "ts": 1796942136.0207045,
+    "keyword": "Roberto Luque"
+  },
+  "f0cde4a17b77d1f977ae4040": {
+    "ts": 1796942137.625485,
     "keyword": "Roberto Luque"
   }
 }
