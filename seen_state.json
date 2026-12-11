@@ -1,12 +1,4 @@
 {
-  "75d6043bf6be66f1b0383ba8": {
-    "ts": 1796378016.0018528,
-    "keyword": "Cierre vial"
-  },
-  "41ea306c5a8490fce7ea41b2": {
-    "ts": 1796378236.1224747,
-    "keyword": "CNT"
-  },
   "7ebf404cb535d31669636646": {
     "ts": 1796410867.9761178,
     "keyword": "Cierre vial"
@@ -141,6 +133,14 @@
   },
   "f0cde4a17b77d1f977ae4040": {
     "ts": 1796942137.625485,
+    "keyword": "Roberto Luque"
+  },
+  "1f20ab46987cdbb74818a1ed": {
+    "ts": 1796990083.034492,
+    "keyword": "Roberto Luque"
+  },
+  "08caaf8688175dc2d3af508a": {
+    "ts": 1796990084.649981,
     "keyword": "Roberto Luque"
   }
 }
