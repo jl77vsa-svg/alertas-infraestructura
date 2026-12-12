@@ -1,20 +1,4 @@
 {
-  "7ebf404cb535d31669636646": {
-    "ts": 1796410867.9761178,
-    "keyword": "Cierre vial"
-  },
-  "aa1778edb0b853f03b33ded1": {
-    "ts": 1796411136.1050315,
-    "keyword": "Registro Civil"
-  },
-  "b3fcb36d020ea2b8a4f99f80": {
-    "ts": 1796411137.5855265,
-    "keyword": "Registro Civil"
-  },
-  "97f5f839e34ecbcd8fbe7e0a": {
-    "ts": 1796434999.320751,
-    "keyword": "Ministerio de Infraestructura"
-  },
   "41aad46a926cfc1c48a4d607": {
     "ts": 1796464423.1494977,
     "keyword": "Quinto Puente"
@@ -141,6 +125,14 @@
   },
   "08caaf8688175dc2d3af508a": {
     "ts": 1796990084.649981,
+    "keyword": "Roberto Luque"
+  },
+  "41a941e65a19bc2ff3f0dc59": {
+    "ts": 1797050299.6747544,
+    "keyword": "Vía"
+  },
+  "9c7e4458273590e4d00809f1": {
+    "ts": 1797050658.929629,
     "keyword": "Roberto Luque"
   }
 }
