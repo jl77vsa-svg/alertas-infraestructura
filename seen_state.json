@@ -1,40 +1,4 @@
 {
-  "468dba55ca248d9846b0a816": {
-    "ts": 1796661282.7184868,
-    "keyword": "Postal"
-  },
-  "c71b85ce8a1da89cc908d76d": {
-    "ts": 1796661308.040077,
-    "keyword": "ANT"
-  },
-  "017257fc749cb59e3e6efb3f": {
-    "ts": 1796707508.6086864,
-    "keyword": "Quinto Puente"
-  },
-  "dbeb2e2b5d1a062effcd0615": {
-    "ts": 1796707510.236944,
-    "keyword": "Quinto Puente"
-  },
-  "5fae883abd73f1c8ce8fedc1": {
-    "ts": 1796707844.8121083,
-    "keyword": "Registro Civil"
-  },
-  "3856698465af00e610073775": {
-    "ts": 1796707846.4781754,
-    "keyword": "Registro Civil"
-  },
-  "164af90b52d9c121d3d4b3bc": {
-    "ts": 1796707932.5055742,
-    "keyword": "CTE"
-  },
-  "46084d3cafe0988e7618b773": {
-    "ts": 1796707934.1110833,
-    "keyword": "CTE"
-  },
-  "e8884e39f87504c869a82c6d": {
-    "ts": 1796707966.4053538,
-    "keyword": "Roberto Luque"
-  },
   "29a5c5fcfc1e83759dfd4efb": {
     "ts": 1796749786.1791096,
     "keyword": "Cierre vial"
@@ -158,5 +122,21 @@
   "94fd59f4496b7d81c25c8329": {
     "ts": 1797258832.1770055,
     "keyword": "Vía"
+  },
+  "d00799e4e96528b164188268": {
+    "ts": 1797335058.7416062,
+    "keyword": "Buses"
+  },
+  "6d3cba3ae40d1540ebf22025": {
+    "ts": 1797335319.3685303,
+    "keyword": "Roberto Luque"
+  },
+  "f924c65e5aef0eea0df74454": {
+    "ts": 1797335321.0082793,
+    "keyword": "Roberto Luque"
+  },
+  "1377abc2fb53fcfc1daa813f": {
+    "ts": 1797335322.7881927,
+    "keyword": "Roberto Luque"
   }
 }
