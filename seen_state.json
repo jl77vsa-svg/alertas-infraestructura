@@ -1,12 +1,4 @@
 {
-  "769b8d5653a66c62d0568762": {
-    "ts": 1796830549.155914,
-    "keyword": "Ministerio de Infraestructura"
-  },
-  "a43149ed3282a079715f4c2d": {
-    "ts": 1796830766.3950143,
-    "keyword": "Cierre vial"
-  },
   "30cd2993b87e329598ee5a3d": {
     "ts": 1796882616.9118795,
     "keyword": "Cierre vial"
@@ -122,5 +114,17 @@
   "1914cc354d7a21ccff524189": {
     "ts": 1797398721.8657606,
     "keyword": "Roberto Luque"
+  },
+  "4041b3750e67dc4cebdf7661": {
+    "ts": 1797437410.9081268,
+    "keyword": "PROGEN"
+  },
+  "38526066bc91f39071d071af": {
+    "ts": 1797437522.4788373,
+    "keyword": "Vía"
+  },
+  "3b97dbaa8cd0d89c98e0d495": {
+    "ts": 1797437523.9548252,
+    "keyword": "Vía"
   }
 }
