@@ -1,12 +1,4 @@
 {
-  "01e7cb5a7f4045c5448d9965": {
-    "ts": 1797462602.8561475,
-    "keyword": "Vía"
-  },
-  "ee6f31d14e3efbf33198b425": {
-    "ts": 1797462604.2890534,
-    "keyword": "Vía"
-  },
   "93ff7c7d6435fa3c429ebefc": {
     "ts": 1797477659.825442,
     "keyword": "PROGEN"
@@ -162,5 +154,21 @@
   "f58ed916933d57f79225ad1d": {
     "ts": 1798055450.4861689,
     "keyword": "Conectividad"
+  },
+  "dba79238bb2b9af33a231240": {
+    "ts": 1798070092.4978414,
+    "keyword": "Vía"
+  },
+  "804dfa21fa4eff399e0e3d51": {
+    "ts": 1798070093.922636,
+    "keyword": "Vía"
+  },
+  "4d2c8a439571cdee3951d6f4": {
+    "ts": 1798070216.0717485,
+    "keyword": "Buses"
+  },
+  "d880a1437ad80ed63de6127b": {
+    "ts": 1798070497.857731,
+    "keyword": "Roberto Luque"
   }
 }
