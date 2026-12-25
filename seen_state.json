@@ -1,8 +1,4 @@
 {
-  "34bfb1bb042184109d9751c8": {
-    "ts": 1797573960.4712777,
-    "keyword": "Conectividad"
-  },
   "67258e182269c0e3ef71c54f": {
     "ts": 1797616317.3892803,
     "keyword": "MIT"
@@ -166,5 +162,13 @@
   "960bb09fced1484acce79a21": {
     "ts": 1798156333.8111308,
     "keyword": "Cierre vial"
+  },
+  "f40b5edb0ac67443c69f8f4b": {
+    "ts": 1798202655.443045,
+    "keyword": "Vía"
+  },
+  "b8de677c5ce37151f617519b": {
+    "ts": 1798202965.1624012,
+    "keyword": "Registro Civil"
   }
 }
