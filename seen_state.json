@@ -1,8 +1,4 @@
 {
-  "0d45d165e89ebc68df085e5f": {
-    "ts": 1798033148.548327,
-    "keyword": "Cierre vial"
-  },
   "5bcee619a5b2229e0eec2291": {
     "ts": 1798055220.5008373,
     "keyword": "Vía"
@@ -222,5 +218,45 @@
   "64e74bed030caa1d1710f7fc": {
     "ts": 1798615181.34169,
     "keyword": "CTE"
+  },
+  "c828fcd1c615b22948ca06f6": {
+    "ts": 1798643920.1955264,
+    "keyword": "MIT"
+  },
+  "127021258c65aa255e3ac174": {
+    "ts": 1798644239.0652404,
+    "keyword": "Buses"
+  },
+  "22ca0c562bf640cd40937726": {
+    "ts": 1798644417.0499718,
+    "keyword": "Registro Civil"
+  },
+  "3a86e718e819e7138587f967": {
+    "ts": 1798644418.5086975,
+    "keyword": "Registro Civil"
+  },
+  "43cdc4f9f66bd3ad42195353": {
+    "ts": 1798644419.9433436,
+    "keyword": "Registro Civil"
+  },
+  "09d3a0adb695174fc3cf0834": {
+    "ts": 1798644421.3657668,
+    "keyword": "Registro Civil"
+  },
+  "44e2846773e500964a83c45d": {
+    "ts": 1798644473.0227065,
+    "keyword": "ANT"
+  },
+  "f60930ba7a3bc9a613cf31ea": {
+    "ts": 1798644474.4856668,
+    "keyword": "ANT"
+  },
+  "bd19313593fbd4f70ae019ba": {
+    "ts": 1798644475.9196858,
+    "keyword": "ANT"
+  },
+  "9157db04751e38c2c232d4ce": {
+    "ts": 1798644512.528574,
+    "keyword": "Roberto Luque"
   }
 }
