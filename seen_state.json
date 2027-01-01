@@ -1,12 +1,4 @@
 {
-  "c50364b69ebc70b893e555f0": {
-    "ts": 1798156122.377857,
-    "keyword": "Ministerio de Infraestructura"
-  },
-  "960bb09fced1484acce79a21": {
-    "ts": 1798156333.8111308,
-    "keyword": "Cierre vial"
-  },
   "f40b5edb0ac67443c69f8f4b": {
     "ts": 1798202655.443045,
     "keyword": "Vía"
@@ -306,5 +298,13 @@
   "a8347b1ad9ac44878e572e8e": {
     "ts": 1798757829.5598867,
     "keyword": "Registro Civil"
+  },
+  "dbabf6f18dee2202d0df99d0": {
+    "ts": 1798775202.806798,
+    "keyword": "Vía"
+  },
+  "94d9ab12ebc0affc99e64512": {
+    "ts": 1798775596.1060216,
+    "keyword": "SPPAT"
   }
 }
